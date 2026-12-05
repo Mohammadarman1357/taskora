@@ -1,0 +1,8 @@
+{
+  "name": "Taskora",
+  "description": "Full-stack micro-task and earning marketplace connecting Buyers and Workers with atomic coin escrow, role-based dashboards, submission reviews, withdrawals, and Stripe coin packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
